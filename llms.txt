@@ -1,0 +1,27 @@
+# WaterDro — 24/7 Residential & Commercial Plumber in Chicago, IL
+
+> WaterDro provides licensed, insured 24/7 emergency, residential, and commercial plumbing across Chicago, Illinois. For immediate Chicago dispatch, call **+1 (877) 346-0820**.
+
+## Dispatch & Chicago Service Area
+- **Company**: WaterDro
+- **City**: Chicago, IL
+- **Core Chicago ZIP Codes**: 60614 (Lincoln Park), 60657 (Lakeview), 60601 (Downtown / The Loop), 60622 (Wicker Park), 60647 (Logan Square), and surrounding 606xx neighborhoods
+- **24/7 Direct Phone**: +1 (877) 346-0820 (`tel:+18773460820`)
+- **Hours**: 24/7/365
+
+## Dedicated Chicago Neighborhood ZIP Pages
+- [Lincoln Park 60614 Plumber](https://www.waterdro.com/chicago-60614-lincoln-park-plumber.html): Vintage Greystone repiping, exterior chase freeze protection, and clay sewer hydro-jetting in 60614 (22–28 min dispatch).
+- [Lakeview 60657 Plumber](https://www.waterdro.com/chicago-60657-lakeview-plumber.html): Two-Flat cast-iron stack descaling, basement sump/ejector pump backup protection, and tankless water heaters in 60657 (24–30 min dispatch).
+- [Downtown / The Loop 60601 Plumber](https://www.waterdro.com/chicago-60601-the-loop-plumber.html): High-rise condo booster/PRV valves, certified RPZ backflow testing, and commercial kitchen grease interceptors in 60601 (20–26 min dispatch).
+- [Wicker Park 60622 Plumber](https://www.waterdro.com/chicago-60622-wicker-park-plumber.html): Historic brick two-flat sewer rodding, acoustic leak detection, and restaurant plumbing along Milwaukee/Division/Damen in 60622 (25–32 min dispatch).
+- [Logan Square 60647 Plumber](https://www.waterdro.com/chicago-60647-logan-square-plumber.html): Chicago bungalow overhead sewer/backwater valves, main water service upgrades, and emergency freeze repair in 60647 (26–34 min dispatch).
+
+## Core Service Pages
+- `index.html`: Chicago plumbing overview, AI Photo/Symptom/Voice Diagnoser, Live Open-Meteo Chicago Weather Pipe-Risk Radar & Smart ZIP ETA Engine, and Weekly Gemini AI Plumbing Guide.
+- `Emergency Plumbing.html`: Under-45-minute 24/7 Chicago dispatch for frozen/burst pipes, basement sewer backups, and ruptured water heater tanks.
+- `Leak Repair.html`: Non-invasive acoustic slab leak detection, thermal drywall/ceiling leak locating, and main water line repair.
+- `Drain Cleaning.html`: 4,000 PSI hydro-jetting, HD fiber-optic sewer camera inspection, and motorized rooter clearing.
+- `Water Heaters.html`: Same-day tankless and storage tank water heater repair, flushing, and code-compliant installation.
+- `Pipe Installation.html`: 1–2 day whole-home Uponor PEX-A and Type-L Copper repiping.
+- `Commercial Plumbing.html`: Certified RPZ backflow testing, commercial grease trap maintenance, boilers, and priority commercial SLAs.
+- `Reviews.html`, `Team.html`, `Privacy Policy.html`, `Terms of service.html`.

@@ -1,0 +1,1566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Read verified 4.9/5.0 reviews from Chicago homeowners and businesses for WaterDro leak repair, drain cleaning, water heaters, repiping, and 24/7 emergency plumbing.">
+    <meta name="geo.region" content="US-IL">
+    <meta name="geo.placename" content="Chicago">
+    <meta name="geo.position" content="41.8781;-87.6298">
+    <meta name="ICBM" content="41.8781, -87.6298">
+    <meta name="article:modified_time" content="2026-12-13">
+    <title>WaterDro - Trusted Chicago Plumbing Reviews</title>
+    <link rel="icon" type="image/png" href="image/logo1.png">
+
+    <style>
+        /* --- Mukhya Styles (White, Deep Blue & Cyan Theme) --- */
+        :root {
+            --tw-dark-blue: #003B5C;
+            --tw-light-blue: #00AEEF;
+            --bg-gray: #e2e8f0; 
+            --white: #ffffff;
+            --text-gray: #64748b;
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            --ease-transition: all 0.4s ease;
+            
+            /* White, Deep Blue & Cyan Palette */
+            --primary: #003B5C;      /* Deep Blue */
+            --secondary: #0B1320;    /* Darker Deep Blue */
+            --accent: #00AEEF;       /* Cyan */
+            --text-main: #0f172a;
+            --bg-light: #ffffff;     /* White */
+            --speed: 0.4s;
+            --bg-deep: #0B1320;
+
+            /* Variables from he fe.html */
+            --primary-color: #0284c7;
+            --primary-hover: #0369a1;
+            --dark-bg: #0f172a; 
+            --light-bg: #f0f9ff;
+            --bg-alt: #e0f2fe;
+            --color-deepblue: #0B1320;
+            --color-cyan: #22d3ee;
+            --color-cyan-hover: #67e8f9;
+            --color-text-light: #ffffff;
+            --color-text-gray: #9ca3af;
+            --color-border: #1f2937;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, -apple-system, sans-serif;
+            scroll-behavior: smooth;
+            background-color: var(--white);
+            color: var(--text-main);
+            overflow-x: hidden;
+            line-height: 1.5;
+            width: 100%;
+        }
+
+        /* =========================================
+           WaterDro Wordmark Gradient Styling (Exact Image Match)
+           ========================================= */
+        .wd-water {
+            background: linear-gradient(180deg, #0099ff 0%, #0044cc 55%, #001871 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: #0044cc;
+            display: inline-block;
+        }
+
+        .wd-dro {
+            background: linear-gradient(180deg, #00ffff 0%, #00d0ff 45%, #005eff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: #00d0ff;
+            display: inline-block;
+        }
+
+        .fe-brand-title .wd-water {
+            background: linear-gradient(180deg, #00a8ff 0%, #005ce6 55%, #0038b8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: #0077ff;
+            display: inline-block;
+        }
+
+        /* Darek section mate hover transition */
+        .hover-section {
+            transition: background-color 0.5s ease, box-shadow 0.5s ease;
+        }
+        
+        .hover-section:hover {
+            background-color: var(--light-bg);
+            box-shadow: inset 0 0 30px rgba(0, 174, 239, 0.04);
+        }
+
+        /* =========================================
+           Navbar Styling (Exact from he fe.html)
+           ========================================= */
+        .ser-navbar {
+            background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            height: 95px;
+            display: flex;
+            align-items: center;
+            border-bottom: 4px solid rgba(0, 0, 0, 0.1);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        .ser-nav-container {
+            max-width: 1250px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .ser-logo-section { display: flex; align-items: center; gap: 15px; text-decoration: none; transition: all 0.3s ease-in-out; }
+        .ser-logo-section:hover { transform: scale(1.02); }
+
+        .ser-image-container {
+            width: 55px; height: 55px; border-radius: 50%; border: 3px solid var(--tw-light-blue);
+            display: flex; align-items: center; justify-content: center; background-color: var(--white);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1); overflow: hidden;
+        }
+        .ser-image-container img { width: 70%; height: auto; object-fit: contain; }
+        .ser-logo-text { display: flex; flex-direction: column; line-height: 1; }
+        .ser-brand-name { font-size: 1.8rem; font-weight: 800; color: var(--tw-dark-blue); letter-spacing: -0.5px; }
+        .ser-brand-name span { color: var(--tw-light-blue); }
+        .ser-sub-text { font-size: 0.7rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--text-gray); font-weight: 700; margin-top: 2px; }
+
+        .ser-nav-menu { display: flex; align-items: center; gap: 15px; list-style: none; }
+        .ser-nav-link, .ser-dropdown-trigger {
+            text-decoration: none; font-size: 0.85rem; font-weight: 700; color: var(--tw-dark-blue);
+            padding: 10px 15px; border-radius: 8px; transition: all 0.3s ease-in-out; display: flex; align-items: center;
+            gap: 6px; text-transform: uppercase; cursor: pointer; border: none; background: transparent;
+        }
+        .ser-nav-link:hover, .ser-dropdown-trigger:hover { color: var(--tw-light-blue); background: rgba(0, 174, 239, 0.08); }
+
+        .ser-dropdown-container { position: relative; }
+        .ser-n-arrow { font-size: 0.7rem; transition: transform 0.3s ease; color: var(--tw-light-blue); }
+        .ser-dropdown-container:hover .ser-n-arrow { transform: rotate(180deg); }
+
+        .ser-dropdown {
+            position: absolute; top: 100%; left: 50%; transform: translateX(-50%); background: var(--white);
+            min-width: 240px; border-radius: 12px; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+            list-style: none; padding: 8px; opacity: 0; visibility: hidden; transition: all 0.3s ease-in-out;
+            border: 1px solid rgba(0,0,0,0.05); z-index: 1100; margin-top: 10px;
+        }
+        .ser-dropdown::before {
+            content: ''; position: absolute; top: -6px; left: 50%; transform: translateX(-50%) rotate(45deg);
+            width: 12px; height: 12px; background: var(--white); border-left: 1px solid rgba(0,0,0,0.05); border-top: 1px solid rgba(0,0,0,0.05);
+        }
+        .ser-dropdown-container:hover .ser-dropdown { opacity: 1; visibility: visible; }
+        .ser-dropdown li a { display: block; padding: 12px 16px; color: var(--tw-dark-blue); text-decoration: none; font-size: 0.9rem; font-weight: 600; border-radius: 6px; transition: all 0.3s ease-in-out; }
+        .ser-dropdown li a:hover { background: var(--tw-light-blue); color: var(--white); }
+
+        .ser-call-btn {
+            margin-left: 10px; padding: 12px 28px; background-color: var(--white); border: 2px solid var(--tw-dark-blue);
+            border-radius: 10px; text-decoration: none; font-weight: 800; font-size: 0.85rem; color: var(--tw-dark-blue);
+            transition: all 0.2s ease; box-shadow: 0 4px 0 var(--tw-dark-blue); text-transform: uppercase; display: inline-block; text-align: center;
+        }
+        .ser-call-btn:hover { box-shadow: 0 6px 0 var(--tw-dark-blue); color: var(--tw-light-blue); border-color: var(--tw-light-blue); }
+        .ser-call-btn:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--tw-dark-blue); }
+
+        .ser-menu-toggle { display: none; flex-direction: column; gap: 6px; cursor: pointer; background: none; border: none; padding: 10px; }
+        .ser-menu-toggle span { width: 30px; height: 3px; background-color: var(--tw-dark-blue); border-radius: 3px; transition: all 0.3s ease-in-out; }
+
+        @media (max-width: 992px) {
+            .ser-menu-toggle { display: flex; }
+            .ser-nav-menu {
+                position: absolute; top: 95px; left: 0; width: 100%; background-color: var(--white); flex-direction: column;
+                padding: 10px 0; display: none; border-top: 1px solid #eee; gap: 0; max-height: calc(100vh - 95px); overflow-y: auto; box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+            }
+            .ser-nav-menu.ser-active { display: flex; }
+            .ser-nav-menu li { width: 100%; border-bottom: 1px solid #f1f5f9; }
+            .ser-nav-link, .ser-dropdown-trigger { width: 100%; padding: 18px 24px; border-radius: 0; justify-content: space-between; font-size: 0.95rem; }
+            .ser-dropdown { position: static; transform: none; width: 100%; opacity: 1; visibility: visible; display: none; box-shadow: none; background: #f8fafc; padding: 0 0 0 20px; border: none; margin-top: 0; }
+            .ser-dropdown::before { display: none; }
+            .ser-dropdown-container.ser-mobile-open .ser-dropdown { display: block; }
+            .ser-dropdown-container.ser-mobile-open .ser-n-arrow { transform: rotate(180deg); }
+            .ser-call-btn { margin: 20px 24px; display: block; box-shadow: 0 4px 0 var(--tw-dark-blue); }
+        }
+
+        /* =========================================
+           FOOTER (Exact from he fe.html)
+           ========================================= */
+        .fe-site-footer {
+            background-color: var(--color-deepblue);
+            color: var(--color-text-gray);
+            padding: 4rem 0 2rem 0;
+            border-top: 4px solid var(--color-cyan);
+        }
+
+        .fe-container {
+            max-width: 1280px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .fe-footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        @media (min-width: 768px) {
+            .fe-footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .fe-footer-grid {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 2rem;
+            }
+        }
+
+        .fe-brand-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 1.25rem;
+            text-decoration: none;
+        }
+
+        .fe-footer-logo {
+            height: 40px;
+            width: auto;
+            display: block;
+        }
+
+        .fe-brand-title {
+            font-size: 1.875rem;
+            font-weight: 800;
+            color: var(--color-text-light);
+            letter-spacing: -0.025em;
+        }
+
+        .fe-text-cyan {
+            color: var(--color-cyan);
+        }
+
+        .fe-brand-desc {
+            font-size: 0.875rem;
+            line-height: 1.625;
+            padding-right: 1rem;
+        }
+
+        .fe-footer-heading {
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: var(--color-text-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .fe-footer-list {
+            list-style: none;
+        }
+
+        .fe-footer-list li {
+            margin-bottom: 0.75rem;
+        }
+
+        .fe-footer-list a {
+            display: flex;
+            align-items: center;
+            color: var(--color-text-gray);
+            text-decoration: none;
+            font-size: 0.875rem;
+            transition: color 0.2s ease;
+        }
+
+        .fe-footer-list a:hover {
+            color: var(--color-cyan);
+        }
+
+        .fe-link-icon {
+            width: 1rem;
+            height: 1rem;
+            color: var(--color-cyan);
+            margin-right: 0.5rem;
+            transition: transform 0.2s ease;
+        }
+
+        .fe-footer-list a:hover .fe-link-icon {
+            transform: translateX(4px);
+        }
+
+        .fe-contact-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1rem;
+        }
+        
+        .fe-contact-icon {
+            width: 1.25rem;
+            height: 1.25rem;
+            color: var(--color-cyan);
+            margin-right: 0.75rem;
+            flex-shrink: 0;
+            margin-top: 0.125rem;
+        }
+
+        .fe-contact-text {
+            color: var(--color-text-light);
+            text-decoration: none;
+            font-size: 0.875rem;
+            transition: color 0.2s ease;
+        }
+
+        .fe-contact-text.fe-large {
+            font-size: 1.125rem;
+            font-weight: 500;
+        }
+
+        .fe-contact-text:hover {
+            color: var(--color-cyan);
+        }
+
+        .fe-footer-bottom {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            padding-top: 2rem;
+            border-top: 1px solid var(--color-border);
+            font-size: 0.875rem;
+            gap: 1rem;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .fe-footer-bottom {
+                flex-direction: row;
+                text-align: left;
+            }
+        }
+
+        .fe-bottom-links {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .fe-bottom-links a {
+            color: var(--color-text-gray);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .fe-bottom-links a:hover {
+            color: var(--color-cyan);
+        }
+
+        .footer-containerfoofon { background: linear-gradient(145deg, #020617, #0f172a); color: var(--white); position: relative; padding-top: clamp(80px, 12vw, 120px); padding-bottom: 30px; display: flex; flex-direction: column; align-items: center; width: 100%; }
+        .curve-dividerfoofon { position: absolute; top: 0; left: 0; width: 100%; line-height: 0; transform: translateY(-1px); }
+        .curve-dividerfoofon svg { display: block; width: 100%; height: clamp(40px, 6vw, 80px); }
+        .curve-dividerfoofon .shape-fillfoofon { fill: var(--white); }
+
+        /* --- Mukhya Content Styles --- */
+        .container { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 1.5rem; }
+        .flex { display: flex; }
+        .flex-col { flex-direction: column; }
+        .items-center { align-items: center; }
+        .justify-center { justify-content: center; }
+        .text-center { text-align: center; }
+        .relative { position: relative; }
+        .absolute { position: absolute; }
+        .inset-0 { top: 0; right: 0; bottom: 0; left: 0; }
+        .hidden { display: none; }
+
+        @media (min-width: 768px) { .md-block { display: block; } }
+
+        .reveal { opacity: 0; transform: translateY(40px); transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        /* Aakarshak Hero Section (Deep Blue & Cyan Theme) */
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(11, 19, 32, 0.92) 0%, rgba(0, 59, 92, 0.88) 50%, rgba(0, 174, 239, 0.75) 100%), 
+                        url('https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: calc(100vh - 95px);
+            padding: 4rem 0;
+            display: flex;
+            align-items: center;
+            overflow: hidden; 
+            position: relative;
+        }
+
+        /* Animated Orbs (Cyan & Deep Blue) */
+        .orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            animation: floatOrb 10s infinite ease-in-out alternate;
+            opacity: 0.5;
+            transition: var(--ease-transition);
+        }
+        .hero-gradient:hover .orb-1 { transform: scale(1.3) translate(20px, -20px); opacity: 0.7; }
+        .hero-gradient:hover .orb-2 { transform: scale(1.3) translate(-20px, 20px); opacity: 0.7; }
+        
+        .orb-1 { top: -10%; left: -10%; width: 500px; height: 500px; background: var(--tw-light-blue); animation-delay: 0s; }
+        .orb-2 { bottom: -10%; right: -10%; width: 400px; height: 400px; background: var(--color-cyan); animation-delay: -5s; }
+        
+        @keyframes floatOrb {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(50px, 50px) scale(1.2); }
+        }
+
+        /* Hero Flip Card Styles */
+        .hero-flip-container {
+            perspective: 1000px;
+            display: inline-block;
+            width: 100%;
+            max-width: 320px;
+            height: 280px;
+            z-index: 20;
+        }
+        
+        .hero-flip-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            transform-style: preserve-3d;
+        }
+        
+        .hero-flip-container:hover .hero-flip-inner {
+            transform: rotateY(180deg);
+        }
+        
+        .hero-flip-front, .hero-flip-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 2rem;
+            background: rgba(0, 59, 92, 0.45);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(34, 211, 238, 0.35);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            color: var(--white);
+        }
+        
+        .hero-flip-front {
+            gap: 1rem;
+        }
+        
+        .hero-flip-back {
+            transform: rotateY(180deg);
+            background: linear-gradient(135deg, var(--tw-dark-blue), var(--color-deepblue));
+            border: 2px solid var(--color-cyan);
+            box-shadow: 0 15px 40px 0 rgba(0, 174, 239, 0.4);
+        }
+
+        .floating { animation: floating 3s ease-in-out infinite; }
+        @keyframes floating { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-12px); } }
+
+        .hero-title {
+            font-family: "Playfair Display", serif;
+            font-size: clamp(2.2rem, 7vw, 5.2rem);
+            font-weight: 800; 
+            line-height: 1.1; 
+            margin-bottom: 1.5rem; 
+            color: var(--white);
+            text-shadow: 2px 4px 10px rgba(0,0,0,0.5);
+            transition: var(--transition);
+        }
+        
+        .hero-gradient:hover .hero-title {
+            transform: scale(1.02);
+            text-shadow: 4px 8px 15px rgba(0,0,0,0.6);
+        }
+
+        .hero-subtitle { 
+            font-size: clamp(0.95rem, 2vw, 1.25rem); 
+            color: #e0f2fe; 
+            max-width: 48rem; 
+            margin: 0 auto 2.5rem; 
+            font-weight: 400; 
+            text-shadow: 1px 2px 5px rgba(0,0,0,0.5);
+            padding: 0 0.5rem;
+        }
+
+        .stats-section { padding: 4rem 0; border-bottom: 1px solid #e0f2fe; background: var(--white); }
+        .stats-grid { display: grid; grid-template-columns: repeat(1, 1fr); gap: 1.5rem; }
+        @media (min-width: 480px) { .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 2rem; } }
+        @media (min-width: 1024px) { .stats-grid { grid-template-columns: repeat(4, 1fr); } }
+        
+        .stat-item {
+            transition: var(--transition);
+            padding: 1.5rem;
+            border-radius: 1rem;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            background: var(--light-bg);
+            border: 1px solid #e0f2fe;
+        }
+        
+        .stat-item::before {
+            content: '';
+            position: absolute;
+            top: 50%; left: 50%;
+            width: 0; height: 0;
+            background: radial-gradient(circle, rgba(0,174,239,0.15) 0%, rgba(0,0,0,0) 70%);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s ease, height 0.6s ease;
+            z-index: -1;
+            border-radius: 50%;
+        }
+
+        .stat-item:hover::before { width: 300px; height: 300px; }
+        
+        .stat-item:hover {
+            transform: translateY(-10px) scale(1.03);
+            background-color: var(--white);
+            box-shadow: 0 20px 35px -5px rgba(0, 174, 239, 0.2);
+            border-bottom: 3px solid var(--tw-light-blue);
+        }
+
+        .stat-val { font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 700; color: var(--tw-dark-blue); transition: var(--transition); }
+        .stat-item:hover .stat-val { color: var(--tw-light-blue); transform: scale(1.1); text-shadow: 0 4px 10px rgba(0,174,239,0.2); }
+        .stat-label { text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.85rem; color: var(--text-gray); font-weight: 600; transition: var(--transition); }
+        .stat-item:hover .stat-label { color: var(--tw-dark-blue); }
+
+        .slider-section { padding: 5rem 0; background: var(--white); }
+        .slider-container { overflow: hidden; position: relative; width: 100%; border-radius: 2rem; box-shadow: 0 25px 50px -12px rgba(0, 59, 92, 0.12); transition: var(--transition); border: 1px solid #e0f2fe; }
+        @media (min-width: 768px) { .slider-container { border-radius: 3rem; } }
+        .slider-container:hover { box-shadow: 0 40px 70px -15px rgba(0, 174, 239, 0.25); border-color: var(--tw-light-blue); transform: translateY(-5px); }
+        
+        .slider-track { display: flex; transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1); width: 100%; }
+        .slide { min-width: 100%; background: var(--white); }
+        .slide-content { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 2rem; padding: 2.5rem 1.5rem; transition: var(--transition); }
+        @media (min-width: 768px) { .slide-content { flex-direction: row; text-align: left; padding: 4.5rem; gap: 4rem; } }
+        
+        .slide-img { width: 10rem; height: 10rem; border-radius: 1.5rem; object-fit: cover; box-shadow: 0 20px 25px -5px rgba(0, 59, 92, 0.15); flex-shrink: 0; border: 3px solid var(--color-cyan); transition: var(--transition); }
+        @media (min-width: 768px) { .slide-img { width: 12rem; height: 12rem; } }
+        .slide-content:hover .slide-img { transform: scale(1.08) rotate(0deg) !important; box-shadow: 0 30px 40px rgba(0,174,239,0.3); border-color: var(--tw-dark-blue); }
+        
+        .quote-icon { width: 3rem; height: 3rem; fill: #bae6fd; margin: 0 auto 1rem; transition: var(--transition); display: block; }
+        @media (min-width: 768px) { .quote-icon { width: 3.5rem; height: 3.5rem; margin: 0 0 1.5rem 0; } }
+        .slide-content:hover .quote-icon { fill: var(--tw-light-blue); transform: scale(1.15) rotate(-8deg); filter: drop-shadow(0 5px 10px rgba(0,174,239,0.4)); }
+
+        .slider-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 3rem; height: 3rem; border-radius: 50%; background: var(--tw-dark-blue); color: var(--white); display: flex; align-items: center; justify-content: center; border: 2px solid var(--color-cyan); cursor: pointer; z-index: 10; transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        @media (min-width: 768px) { .slider-nav { width: 3.5rem; height: 3.5rem; } }
+        .slider-nav:hover { background: var(--tw-light-blue); color: var(--white); transform: translateY(-50%) scale(1.15); box-shadow: 0 10px 20px rgba(0, 174, 239, 0.4); }
+        .slider-nav-prev { left: 0.5rem; }
+        .slider-nav-next { right: 0.5rem; }
+        @media (min-width: 1024px) {
+            .slider-nav-prev { left: -1.5rem; }
+            .slider-nav-next { right: -1.5rem; }
+        }
+
+        .flip-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; padding: 2rem 0; }
+        @media (min-width: 640px) { .flip-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1024px) { .flip-grid { grid-template-columns: repeat(3, 1fr); padding: 4rem 0; } }
+        .flip-card { perspective: 1000px; height: 340px; cursor: pointer; border-radius: 2rem; }
+        .flip-card-inner { position: relative; width: 100%; height: 100%; transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275); transform-style: preserve-3d; }
+        
+        .flip-card:hover .flip-card-inner { transform: rotateY(180deg) scale(1.03); }
+        
+        .flip-card-front, .flip-card-back { position: absolute; width: 100%; height: 100%; backface-visibility: hidden; border-radius: 2rem; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 2rem; text-align: center; transition: var(--ease-transition); }
+        .flip-card-front { background: var(--white); border: 2px solid #e0f2fe; box-shadow: 0 10px 20px -5px rgba(0, 59, 92, 0.06); }
+        .flip-card-back { background: linear-gradient(135deg, var(--tw-dark-blue), var(--color-deepblue)); color: var(--white); transform: rotateY(180deg); box-shadow: 0 20px 40px rgba(0, 59, 92, 0.35); border: 2px solid var(--color-cyan); }
+        
+        .flip-card:hover .flip-card-front { box-shadow: 0 20px 40px rgba(0, 174, 239, 0.15); }
+
+        .reviews-section { padding: 5rem 0; background: var(--white); }
+        .reviews-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+        @media (min-width: 640px) { .reviews-grid { grid-template-columns: repeat(2, 1fr); gap: 2rem; } }
+        @media (min-width: 1024px) { .reviews-grid { grid-template-columns: repeat(3, 1fr); } }
+        
+        .review-card { background: var(--white); padding: 2rem; border-radius: 1.75rem; border: 1px solid #bae6fd; transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); cursor: pointer; position: relative; overflow: hidden; z-index: 1; display: flex; flex-direction: column; justify-content: space-between; }
+        .review-card::before {
+            content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(180deg, rgba(0,174,239,0.06) 0%, rgba(255,255,255,0) 100%); transform: translateY(-100%); transition: transform 0.5s ease; z-index: -1;
+        }
+        .review-card::after {
+            content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 5px; background: var(--tw-light-blue); transform: scaleX(0); transition: transform 0.5s ease; transform-origin: center;
+        }
+        
+        .review-card:hover { transform: translateY(-10px) scale(1.02); box-shadow: 0 25px 45px -10px rgba(0, 174, 239, 0.2); border-color: var(--tw-light-blue); }
+        .review-card:hover::before { transform: translateY(0); }
+        .review-card:hover::after { transform: scaleX(1); }
+        
+        .review-avatar { width: 3.5rem; height: 3.5rem; border-radius: 1rem; background: var(--light-bg); border: 1px solid var(--color-cyan); display: flex; align-items: center; justify-content: center; font-weight: 700; color: var(--tw-dark-blue); transition: var(--transition); flex-shrink: 0; }
+        .review-card:hover .review-avatar { background: var(--tw-dark-blue); color: var(--color-cyan); transform: rotate(8deg) scale(1.1); box-shadow: 0 10px 15px rgba(0, 59, 92, 0.25); }
+
+        .star-svg, .star-small { width: 1.5rem; height: 1.5rem; fill: var(--color-cyan); transition: var(--ease-transition); }
+        .star-small { width: 1rem; height: 1rem; }
+        .review-card:hover .star-small { transform: scale(1.2) rotate(15deg); filter: drop-shadow(0 2px 4px rgba(0, 174, 239, 0.4)); }
+
+        /* Mobile Responsive Adjustments */
+        @media (max-width: 768px) {
+            .hero-gradient { background-attachment: scroll; padding: 3rem 0; min-height: auto; }
+            .slider-section, .reviews-section { padding: 3.5rem 0; }
+            .stats-section { padding: 2.5rem 0; }
+            .flip-card { height: 300px; }
+        }
+    </style>
+    <script type="application/ld+json" id="wd-chicago-schema">
+{
+  "@context": "https://schema.org",
+  "@type": "Plumber",
+  "@id": "https://www.waterdro.com/Reviews.html#plumber",
+  "name": "WaterDro",
+  "url": "https://www.waterdro.com/Reviews.html",
+  "telephone": "+1-877-346-0820",
+  "description": "Read verified 4.9/5.0 reviews from Chicago homeowners and businesses for WaterDro leak repair, drain cleaning, water heaters, repiping, and 24/7 emergency plumbing.",
+  "serviceType": "Verified Chicago Customer Plumbing Reviews",
+  "openingHours": "Mo-Su 00:00-23:59",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Chicago",
+    "addressRegion": "IL",
+    "postalCode": "60601",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 41.8781,
+    "longitude": -87.6298
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Chicago"
+    },
+    {
+      "@type": "PostalCodeSpecification",
+      "postalCode": "60614"
+    },
+    {
+      "@type": "PostalCodeSpecification",
+      "postalCode": "60657"
+    },
+    {
+      "@type": "PostalCodeSpecification",
+      "postalCode": "60601"
+    },
+    {
+      "@type": "PostalCodeSpecification",
+      "postalCode": "60622"
+    },
+    {
+      "@type": "PostalCodeSpecification",
+      "postalCode": "60647"
+    }
+  ],
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".hero-title",
+      ".hero-subtitle"
+    ]
+  }
+}
+    </script>
+</head>
+<body>
+
+    <!-- NAVBAR (Same to same as he fe.html) -->
+    <nav class="ser-navbar">
+        <div class="ser-nav-container">
+            
+            <a href="index.html" class="ser-logo-section">
+   <div class="ser-image-container">
+                   <img src="image/logo.png" alt="Logo" style="width: 48px; height: 48px; object-fit: cover; border-radius: 50%;">
+                </div>
+             
+                <div class="ser-logo-text">
+                    <span class="ser-brand-name"><span class="wd-water">Water</span><span class="wd-dro">Dro</span></span>
+                  
+                </div>
+            </a>
+
+            <ul class="ser-nav-menu" id="navMenu">
+                <li><a href="index.html" class="ser-nav-link">Home</a></li>
+                
+                <li class="ser-dropdown-container" id="servicesDropdown">
+                    <button class="ser-dropdown-trigger">
+                        Services <span class="ser-n-arrow">▼</span>
+                    </button>
+                    <ul class="ser-dropdown">
+                        <li><a href="Leak Repair.html">Leak Repair</a></li>
+                       
+                        <li><a href="Drain Cleaning.html">Drain Cleaning</a></li>
+                        <li><a href="Water Heaters.html">Water Heaters</a></li>
+                        
+                        <li><a href="Pipe Installation.html">Pipe Installation</a></li>
+                        <li><a href="Commercial Plumbing.html">Commercial Plumbing</a></li>
+                           <li><a href="Emergency Plumbing.html">24/7 Emergency</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="Reviews.html" class="ser-nav-link">Trusted Reviews</a></li>
+                <li><a href="Team.html" class="ser-nav-link">Meet Our Team</a></li>
+                <li><a href="tel:+18773460820" class="ser-call-btn">Call Now</a></li>
+            </ul>
+
+            <button class="ser-menu-toggle" id="menuToggle">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Attractive Hero Section with Flip Card -->
+    <header class="relative hero-gradient hover-section">
+        <div class="absolute inset-0 z-0 pointer-events-none opacity-40">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+        </div>
+
+        <div class="container relative z-10 flex flex-col items-center">
+            <div class="reveal glass-card" style="padding: 0.5rem 1.25rem; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.5rem; color: white; background: rgba(0, 59, 92, 0.6); border: 1px solid var(--color-cyan); border-radius: 999px;">
+                <span style="width: 8px; height: 8px; background: var(--color-cyan); border-radius: 50%; box-shadow: 0 0 10px var(--color-cyan);"></span>
+                <span style="font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;">Trusted by 25k+ Homeowners & Businesses</span>
+            </div>
+
+            <div class="text-center" style="width: 100%;">
+                <h1 class="hero-title reveal">
+                    Plumbing Trust That <br class="md-block"> <span style="color: var(--color-cyan);">Protects</span> Your Property
+                </h1>
+                <p class="hero-subtitle reveal">
+                    At WaterDro, we don't just fix pipes—we deliver permanent solutions for leak repairs, drain cleaning, water heaters, and 24/7 emergency plumbing.
+                </p>
+
+                <!-- FLIP CARD FOR HERO SECTION -->
+                <div class="reveal floating hero-flip-container">
+                    <div class="hero-flip-inner">
+                        <div class="hero-flip-front">
+                            <div class="flex" style="gap: 0.5rem;">
+                                <svg class="star-svg" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                <svg class="star-svg" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                <svg class="star-svg" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                <svg class="star-svg" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                <svg class="star-svg" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                            </div>
+                            <div style="font-size: 3.8rem; font-weight: 700; line-height: 1.1;">4.9<span style="font-size: 1.5rem; color: var(--color-cyan);">/5.0</span></div>
+                            <div style="height: 1px; width: 80px; background: rgba(34,211,238,0.4); margin: 0.5rem 0;"></div>
+                            <p style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em; color: #e0f2fe; text-align: center;">WaterDro Client Rating</p>
+                        </div>
+                        <div class="hero-flip-back">
+                            <h3 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 0.5rem; color: var(--color-cyan);">Need a Plumber?</h3>
+                            <p style="text-align: center; font-size: 0.9rem; margin-bottom: 1.5rem; color: #e0f2fe;">Experience fast, reliable residential & commercial plumbing with WaterDro.</p>
+                            <a href="tel:+18773460820" style="display: inline-block; padding: 12px 24px; background: var(--color-cyan); color: var(--color-deepblue); text-decoration: none; border-radius: 8px; font-weight: 800; text-transform: uppercase; font-size: 0.8rem; transition: all 0.3s ease; box-shadow: 0 4px 10px rgba(0,0,0,0.3);">Call WaterDro</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Stats Section -->
+    <section class="stats-section hover-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="reveal text-center stat-item">
+                    <div class="stat-val"><span class="stat-number" data-target="75">0</span>k+</div>
+                    <div class="stat-label">Plumbing Jobs Done</div>
+                </div>
+                <div class="reveal text-center stat-item" style="transition-delay: 0.1s">
+                    <div class="stat-val"><span class="stat-number" data-target="120">0</span>+</div>
+                    <div class="stat-label">Service Locations</div>
+                </div>
+                <div class="reveal text-center stat-item" style="transition-delay: 0.2s">
+                    <div class="stat-val"><span class="stat-number" data-target="500">0</span>+</div>
+                    <div class="stat-label">Master Plumbers</div>
+                </div>
+                <div class="reveal text-center stat-item" style="transition-delay: 0.3s">
+                    <div class="stat-val"><span class="stat-number" data-target="24">0</span>/7</div>
+                    <div class="stat-label">Emergency Response</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Experiences Slider -->
+    <section class="slider-section hover-section">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 3.5rem;">
+                <h2 style="font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5vw, 3.8rem); font-weight: 800; color: var(--tw-dark-blue);" class="reveal">WaterDro Client Stories</h2>
+                <p class="reveal" style="color: var(--text-gray); margin-top: 0.75rem;">Real feedback from homeowners and business owners we've helped.</p>
+            </div>
+
+            <div class="relative">
+                <div class="slider-container" id="sliderContainer">
+                    <div class="slider-track" id="slider">
+                        <!-- Slide 1: Leak Repair -->
+                        <div class="slide">
+                            <div class="slide-content">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=400" class="slide-img" style="transform: rotate(3deg);" alt="Client">
+                                <div style="flex: 1;">
+                                    <svg class="quote-icon" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C20.1216 16 21.017 16.8954 21.017 18V21C21.017 22.1046 20.1216 23 19.017 23H16.017C14.9124 23 14.017 22.1046 14.017 21ZM14.017 21C14.017 16.03 16.702 12.181 21.017 10L21.017 12.652C18.665 13.917 17.202 15.65 16.31 18H19.017C20.1216 18 21.017 18.8954 21.017 20V21C21.017 22.1046 20.1216 23 19.017 23H16.017C14.9124 23 14.017 22.1046 14.017 21ZM3 21L3 18C3 16.8954 3.89543 16 5 16H8C9.10457 16 10 16.8954 10 18V21C10 22.1046 9.10457 23 8 23H5C3.89543 23 3 22.1046 3 21ZM3 21C3 16.03 5.685 12.181 10 10L10 12.652C7.648 13.917 6.185 15.65 5.293 18H8C9.10457 18 10 18.8954 10 20V21C10 22.1046 9.10457 23 8 23H5C3.89543 23 3 22.1046 3 21Z"/></svg>
+                                    <p style="font-size: clamp(1.05rem, 2.5vw, 1.6rem); font-style: italic; color: var(--tw-dark-blue); margin-bottom: 1.5rem;">"WaterDro's Leak Repair team was astounding. They detected a hidden slab leak under our kitchen and fixed it within an hour without ruining our floors!"</p>
+                                    <div>
+                                        <h4 style="font-size: 1.4rem; font-weight: 700; color: var(--color-deepblue);">James Anderson</h4>
+                                        <p style="color: var(--tw-light-blue); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">Leak Repair Service • Lincoln Park, Chicago, IL</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 2: Water Heaters -->
+                        <div class="slide">
+                            <div class="slide-content">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=400" class="slide-img" style="transform: rotate(-2deg);" alt="Client">
+                                <div style="flex: 1;">
+                                    <svg class="quote-icon" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C20.1216 16 21.017 16.8954 21.017 18V21C21.017 22.1046 20.1216 23 19.017 23H16.017C14.9124 23 14.017 22.1046 14.017 21ZM14.017 21C14.017 16.03 16.702 12.181 21.017 10L21.017 12.652C18.665 13.917 17.202 15.65 16.31 18H19.017C20.1216 18 21.017 18.8954 21.017 20V21C21.017 22.1046 20.1216 23 19.017 23H16.017C14.9124 23 14.017 22.1046 14.017 21ZM3 21L3 18C3 16.8954 3.89543 16 5 16H8C9.10457 16 10 16.8954 10 18V21C10 22.1046 9.10457 23 8 23H5C3.89543 23 3 22.1046 3 21ZM3 21C3 16.03 5.685 12.181 10 10L10 12.652C7.648 13.917 6.185 15.65 5.293 18H8C9.10457 18 10 18.8954 10 20V21C10 22.1046 9.10457 23 8 23H5C3.89543 23 3 22.1046 3 21Z"/></svg>
+                                    <p style="font-size: clamp(1.05rem, 2.5vw, 1.6rem); font-style: italic; color: var(--tw-dark-blue); margin-bottom: 1.5rem;">"Our old water heater gave out on a freezing morning. WaterDro installed a brand new tankless water heater the very same afternoon!"</p>
+                                    <div>
+                                        <h4 style="font-size: 1.4rem; font-weight: 700; color: var(--color-deepblue);">Sarah Jenkins</h4>
+                                        <p style="color: var(--tw-light-blue); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">Water Heaters • Lakeview, Chicago, IL</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 3: Drain Cleaning -->
+                        <div class="slide">
+                            <div class="slide-content">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400" class="slide-img" style="transform: rotate(1deg);" alt="Client">
+                                <div style="flex: 1;">
+                                    <svg class="quote-icon" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C20.1216 16 21.017 16.8954 21.017 18V21C21.017 22.1046 20.1216 23 19.017 23H16.017C14.9124 23 14.017 22.1046 14.017 21ZM14.017 21C14.017 16.03 16.702 12.181 21.017 10L21.017 12.652C18.665 13.917 17.202 15.65 16.31 18H19.017C20.1216 18 21.017 18.8954 21.017 20V21C21.017 22.1046 20.1216 23 19.017 23H16.017C14.9124 23 14.017 22.1046 14.017 21ZM3 21L3 18C3 16.8954 3.89543 16 5 16H8C9.10457 16 10 16.8954 10 18V21C10 22.1046 9.10457 23 8 23H5C3.89543 23 3 22.1046 3 21ZM3 21C3 16.03 5.685 12.181 10 10L10 12.652C7.648 13.917 6.185 15.65 5.293 18H8C9.10457 18 10 18.8954 10 20V21C10 22.1046 9.10457 23 8 23H5C3.89543 23 3 22.1046 3 21Z"/></svg>
+                                    <p style="font-size: clamp(1.05rem, 2.5vw, 1.6rem); font-style: italic; color: var(--tw-dark-blue); margin-bottom: 1.5rem;">"Best Drain Cleaning service! Our main sewer line was completely backed up. WaterDro used hydro-jetting and cleared the blockage in no time."</p>
+                                    <div>
+                                        <h4 style="font-size: 1.4rem; font-weight: 700; color: var(--color-deepblue);">Michael Ross</h4>
+                                        <p style="color: var(--tw-light-blue); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">Drain Cleaning • Wicker Park, Chicago, IL</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 4: Pipe Installation -->
+                        <div class="slide">
+                            <div class="slide-content">
+                                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=400" class="slide-img" style="transform: rotate(-3deg);" alt="Client">
+                                <div style="flex: 1;">
+                                    <svg class="quote-icon" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C20.1216 16 21.017 16.8954 21.017 18V21C21.017 22.1046 20.1216 23 19.017 23H16.017C14.9124 23 14.017 22.1046 14.017 21ZM14.017 21C14.017 16.03 16.702 12.181 21.017 10L21.017 12.652C18.665 13.917 17.202 15.65 16.31 18H19.017C20.1216 18 21.017 18.8954 21.017 20V21C21.017 22.1046 20.1216 23 19.017 23H16.017C14.9124 23 14.017 22.1046 14.017 21ZM3 21L3 18C3 16.8954 3.89543 16 5 16H8C9.10457 16 10 16.8954 10 18V21C10 22.1046 9.10457 23 8 23H5C3.89543 23 3 22.1046 3 21ZM3 21C3 16.03 5.685 12.181 10 10L10 12.652C7.648 13.917 6.185 15.65 5.293 18H8C9.10457 18 10 18.8954 10 20V21C10 22.1046 9.10457 23 8 23H5C3.89543 23 3 22.1046 3 21Z"/></svg>
+                                    <p style="font-size: clamp(1.05rem, 2.5vw, 1.6rem); font-style: italic; color: var(--tw-dark-blue); margin-bottom: 1.5rem;">"We hired WaterDro for whole-home Pipe Installation using PEX piping. Our water pressure has doubled and the crew left everything spotless."</p>
+                                    <div>
+                                        <h4 style="font-size: 1.4rem; font-weight: 700; color: var(--color-deepblue);">Emily Davis</h4>
+                                        <p style="color: var(--tw-light-blue); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">Pipe Installation • Logan Square, Chicago, IL</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 5: 24/7 Emergency Plumbing -->
+                        <div class="slide">
+                            <div class="slide-content">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=400" class="slide-img" style="transform: rotate(2deg);" alt="Client">
+                                <div style="flex: 1;">
+                                    <svg class="quote-icon" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C20.1216 16 21.017 16.8954 21.017 18V21C21.017 22.1046 20.1216 23 19.017 23H16.017C14.9124 23 14.017 22.1046 14.017 21ZM14.017 21C14.017 16.03 16.702 12.181 21.017 10L21.017 12.652C18.665 13.917 17.202 15.65 16.31 18H19.017C20.1216 18 21.017 18.8954 21.017 20V21C21.017 22.1046 20.1216 23 19.017 23H16.017C14.9124 23 14.017 22.1046 14.017 21ZM3 21L3 18C3 16.8954 3.89543 16 5 16H8C9.10457 16 10 16.8954 10 18V21C10 22.1046 9.10457 23 8 23H5C3.89543 23 3 22.1046 3 21ZM3 21C3 16.03 5.685 12.181 10 10L10 12.652C7.648 13.917 6.185 15.65 5.293 18H8C9.10457 18 10 18.8954 10 20V21C10 22.1046 9.10457 23 8 23H5C3.89543 23 3 22.1046 3 21Z"/></svg>
+                                    <p style="font-size: clamp(1.05rem, 2.5vw, 1.6rem); font-style: italic; color: var(--tw-dark-blue); margin-bottom: 1.5rem;">"WaterDro's 24/7 Emergency Plumbing saved our basement from flooding at 3 AM when a main pipe burst. Truly reliable day or night!"</p>
+                                    <div>
+                                        <h4 style="font-size: 1.4rem; font-weight: 700; color: var(--color-deepblue);">Robert Wilson</h4>
+                                        <p style="color: var(--tw-light-blue); font-weight: 700; font-size: 0.8rem; text-transform: uppercase;">24/7 Emergency • The Loop, Chicago, IL</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nav Buttons -->
+                <button onclick="moveSlide(-1)" class="slider-nav slider-nav-prev" aria-label="Previous Slide">
+                    <svg style="width: 1.25rem; height: 1.25rem; fill: currentColor;" viewBox="0 0 20 20"><path d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z"/></svg>
+                </button>
+                <button onclick="moveSlide(1)" class="slider-nav slider-nav-next" aria-label="Next Slide">
+                    <svg style="width: 1.25rem; height: 1.25rem; fill: currentColor;" viewBox="0 0 20 20"><path d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"/></svg>
+                </button>
+            </div>
+
+            <!-- Dots -->
+            <div class="flex justify-center" style="gap: 0.6rem; margin-top: 2.5rem; flex-wrap: wrap;">
+                <div onclick="goToSlide(0)" class="slider-dot" style="width: 3.5rem; height: 0.5rem; border-radius: 1rem; background: var(--tw-dark-blue); cursor: pointer; transition: 0.3s;"></div>
+                <div onclick="goToSlide(1)" class="slider-dot" style="width: 2.5rem; height: 0.5rem; border-radius: 1rem; background: #bae6fd; cursor: pointer; transition: 0.3s;"></div>
+                <div onclick="goToSlide(2)" class="slider-dot" style="width: 2.5rem; height: 0.5rem; border-radius: 1rem; background: #bae6fd; cursor: pointer; transition: 0.3s;"></div>
+                <div onclick="goToSlide(3)" class="slider-dot" style="width: 2.5rem; height: 0.5rem; border-radius: 1rem; background: #bae6fd; cursor: pointer; transition: 0.3s;"></div>
+                <div onclick="goToSlide(4)" class="slider-dot" style="width: 2.5rem; height: 0.5rem; border-radius: 1rem; background: #bae6fd; cursor: pointer; transition: 0.3s;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="hover-section" style="padding: 5rem 0; background: var(--light-bg);">
+        <div class="container">
+            <h2 class="text-center reveal" style="font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5vw, 3.8rem); font-weight: 800; margin-bottom: 3rem; color: var(--tw-dark-blue);">Why Choose WaterDro</h2>
+            
+            <div class="flip-grid">
+                <!-- Card 1 -->
+                <div class="flip-card reveal">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div style="width: 5rem; height: 5rem; background: var(--light-bg); border: 2px solid var(--color-cyan); border-radius: 1.5rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
+                                <svg style="width: 2rem; height: 2rem; fill: var(--tw-dark-blue);" viewBox="0 0 20 20"><path d="M10 2a5 5 0 00-5 5v2a2 2 0 00-2 2v5a2 2 0 002 2h10a2 2 0 002-2v-5a2 2 0 00-2-2V7a5 5 0 00-5-5zM7 7a3 3 0 016 0v2H7V7zm3 9a1 1 0 100-2 1 1 0 000 2z"/></svg>
+                            </div>
+                            <h3 style="font-size: 1.5rem; font-weight: 700; color: var(--tw-dark-blue);">Licensed Plumbers</h3>
+                            <p style="color: var(--tw-light-blue); font-size: 0.875rem; font-weight: 600;">Certified & Background Checked</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: var(--color-cyan);">Certified Experts</h3>
+                            <p>Every WaterDro technician is state-licensed, insured, and trained in modern leak repair, repiping, and commercial systems.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="flip-card reveal" style="transition-delay: 0.1s">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div style="width: 5rem; height: 5rem; background: var(--light-bg); border: 2px solid var(--color-cyan); border-radius: 1.5rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
+                                <svg style="width: 2rem; height: 2rem; fill: var(--tw-dark-blue);" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                            </div>
+                            <h3 style="font-size: 1.5rem; font-weight: 700; color: var(--tw-dark-blue);">Full Coverage</h3>
+                            <p style="color: var(--tw-light-blue); font-size: 0.875rem; font-weight: 600;">$1M Plumbing Protection</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: var(--color-cyan);">Worry-Free Work</h3>
+                            <p>All our pipe installations, sewer line repairs, and water heater replacements are backed by comprehensive liability coverage.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="flip-card reveal" style="transition-delay: 0.2s">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div style="width: 5rem; height: 5rem; background: var(--light-bg); border: 2px solid var(--color-cyan); border-radius: 1.5rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
+                                <svg style="width: 2rem; height: 2rem; fill: var(--tw-dark-blue);" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4 4a2 2 0 00-2 2v4a2 2 0 002 2V6h10a2 2 0 00-2-2H4zm2 6a2 2 0 012-2h8a2 2 0 012 2v4a2 2 0 01-2 2H8a2 2 0 01-2-2v-4zm6 4a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/></svg>
+                            </div>
+                            <h3 style="font-size: 1.5rem; font-weight: 700; color: var(--tw-dark-blue);">Upfront Pricing</h3>
+                            <p style="color: var(--tw-light-blue); font-size: 0.875rem; font-weight: 600;">No Overtime Surprises</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: var(--color-cyan);">Honest Quotes</h3>
+                            <p>Before our plumbers touch a wrench, you get a clear flat-rate quote. No hidden fees, even on 24/7 emergency plumbing calls.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="flip-card reveal" style="transition-delay: 0.3s">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div style="width: 5rem; height: 5rem; background: var(--light-bg); border: 2px solid var(--color-cyan); border-radius: 1.5rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
+                                <svg style="width: 2rem; height: 2rem; fill: var(--tw-dark-blue);" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                            </div>
+                            <h3 style="font-size: 1.5rem; font-weight: 700; color: var(--tw-dark-blue);">24/7 Emergency</h3>
+                            <p style="color: var(--tw-light-blue); font-size: 0.875rem; font-weight: 600;">Rapid Dispatch Trucks</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: var(--color-cyan);">Day or Night</h3>
+                            <p>Burst pipes, overflowing toilets, and major leaks don't wait. WaterDro's emergency response team arrives fast 365 days a year.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="flip-card reveal" style="transition-delay: 0.4s">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div style="width: 5rem; height: 5rem; background: var(--light-bg); border: 2px solid var(--color-cyan); border-radius: 1.5rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
+                                <svg style="width: 2rem; height: 2rem; fill: var(--tw-dark-blue);" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+                            </div>
+                            <h3 style="font-size: 1.5rem; font-weight: 700; color: var(--tw-dark-blue);">Leak-Free Guarantee</h3>
+                            <p style="color: var(--tw-light-blue); font-size: 0.875rem; font-weight: 600;">100% Workmanship Warranty</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: var(--color-cyan);">Fixed Right</h3>
+                            <p>We stand behind every drain cleaning, pipe fitting, and repair. If an issue returns within our warranty period, we fix it free.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="flip-card reveal" style="transition-delay: 0.5s">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div style="width: 5rem; height: 5rem; background: var(--light-bg); border: 2px solid var(--color-cyan); border-radius: 1.5rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
+                                <svg style="width: 2rem; height: 2rem; fill: var(--tw-dark-blue);" viewBox="0 0 24 24"><path d="M17 8C14.24 8 12 10.24 12 13C12 15.76 14.24 18 17 18C19.76 18 22 15.76 22 13C22 10.24 19.76 8 17 8ZM17 16C15.34 16 14 14.66 14 13C14 11.34 15.34 10 17 10C18.66 10 20 11.34 20 13C20 14.66 18.66 16 17 16ZM10 10.5C10 9.12 8.88 8 7.5 8C6.12 8 5 9.12 5 10.5C5 11.88 6.12 13 7.5 13C8.88 13 10 11.88 10 10.5ZM17 3.5C17 2.12 15.88 1 14.5 1H9.5C8.12 1 7 2.12 7 3.5C7 4.88 8.12 6 9.5 6H14.5C15.88 6 17 4.88 17 3.5Z"/></svg>
+                            </div>
+                            <h3 style="font-size: 1.5rem; font-weight: 700; color: var(--tw-dark-blue);">Water Saving</h3>
+                            <p style="color: var(--tw-light-blue); font-size: 0.875rem; font-weight: 600;">High-Efficiency Fixtures</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: var(--color-cyan);">Eco-Plumbing</h3>
+                            <p>From tankless water heaters to chemical-free hydro-jet drain cleaning, WaterDro helps lower your water and utility bills.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 18 Verified Reviews Section (All Customized for WaterDro Plumbing Services) -->
+    <section class="reviews-section hover-section">
+        <div class="container">
+            <h2 class="text-center reveal" style="font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5vw, 3.8rem); font-weight: 800; margin-bottom: 3.5rem; color: var(--tw-dark-blue);">Verified WaterDro Reviews</h2>
+            <div class="reviews-grid">
+                
+                <!-- Review 1 -->
+                <div class="review-card reveal">
+                    <div>
+                        <div class="flex items-center" style="gap: 1rem; margin-bottom: 1.25rem;">
+                            <div class="review-avatar">KT</div>
+                            <div>
+                                <h4 style="font-weight: 700; color: var(--tw-dark-blue);">Kevin Thompson</h4>
+                                <div class="flex" style="gap: 2px;">
+                                    <span style="color: var(--tw-light-blue);">★★★★★</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-main); font-style: italic;">"Highly professional Leak Repair service! The WaterDro plumber arrived right on time, located the copper pipe pinhole leak behind our drywall, and fixed it cleanly."</p>
+                    </div>
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--tw-light-blue); margin-top: 1.5rem; text-transform: uppercase;">Verified Service: Leak Repair • 1 hour ago</p>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="review-card reveal">
+                    <div>
+                        <div class="flex items-center" style="gap: 1rem; margin-bottom: 1.25rem;">
+                            <div class="review-avatar">LR</div>
+                            <div>
+                                <h4 style="font-weight: 700; color: var(--tw-dark-blue);">Linda Ramirez</h4>
+                                <div class="flex" style="gap: 2px;"><span style="color: var(--tw-light-blue);">★★★★★</span></div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-main); font-style: italic;">"Our kitchen sink and shower drains were completely clogged. WaterDro's Drain Cleaning team cleared the buildup quickly and left the bathroom spotless!"</p>
+                    </div>
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--tw-light-blue); margin-top: 1.5rem; text-transform: uppercase;">Verified Service: Drain Cleaning • 4 hours ago</p>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="review-card reveal">
+                    <div>
+                        <div class="flex items-center" style="gap: 1rem; margin-bottom: 1.25rem;">
+                            <div class="review-avatar">BW</div>
+                            <div>
+                                <h4 style="font-weight: 700; color: var(--tw-dark-blue);">Brian White</h4>
+                                <div class="flex" style="gap: 2px;"><span style="color: var(--tw-light-blue);">★★★★★</span></div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-main); font-style: italic;">"Had a 50-gallon unit installed by WaterDro's Water Heaters specialists. They hauled away the old rusted tank and got our hot water running in two hours."</p>
+                    </div>
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--tw-light-blue); margin-top: 1.5rem; text-transform: uppercase;">Verified Service: Water Heaters • 1 day ago</p>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="review-card reveal">
+                    <div>
+                        <div class="flex items-center" style="gap: 1rem; margin-bottom: 1.25rem;">
+                            <div class="review-avatar">SJ</div>
+                            <div>
+                                <h4 style="font-weight: 700; color: var(--tw-dark-blue);">Sarah Jenkins</h4>
+                                <div class="flex" style="gap: 2px;"><span style="color: var(--tw-light-blue);">★★★★★</span></div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-main); font-style: italic;">"We needed full Pipe Installation for our home remodel. WaterDro replaced all the aging galvanized pipes with durable PEX. Water pressure is amazing now!"</p>
+                    </div>
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--tw-light-blue); margin-top: 1.5rem; text-transform: uppercase;">Verified Service: Pipe Installation • 2 days ago</p>
+                </div>
+
+                <!-- Review 5 -->
+                <div class="review-card reveal">
+                    <div>
+                        <div class="flex items-center" style="gap: 1rem; margin-bottom: 1.25rem;">
+                            <div class="review-avatar">MR</div>
+                            <div>
+                                <h4 style="font-weight: 700; color: var(--tw-dark-blue);">Michael Ross</h4>
+                                <div class="flex" style="gap: 2px;"><span style="color: var(--tw-light-blue);">★★★★★</span></div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-main); font-style: italic;">"WaterDro handles all the Commercial Plumbing for our restaurant. Their grease trap maintenance and backflow testing keep our kitchen running smoothly. 5 Stars!"</p>
+                    </div>
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--tw-light-blue); margin-top: 1.5rem; text-transform: uppercase;">Verified Service: Commercial Plumbing • 2 days ago</p>
+                </div>
+
+                <!-- Review 6 -->
+                <div class="review-card reveal">
+                    <div>
+                        <div class="flex items-center" style="gap: 1rem; margin-bottom: 1.25rem;">
+                            <div class="review-avatar">ED</div>
+                            <div>
+                                <h4 style="font-weight: 700; color: var(--tw-dark-blue);">Emily Davis</h4>
+                                <div class="flex" style="gap: 2px;"><span style="color: var(--tw-light-blue);">★★★★★</span></div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-main); font-style: italic;">"Called WaterDro for 24/7 Emergency service when our main water shut-off valve snapped on Sunday night. They arrived in 25 minutes and stopped the flooding!"</p>
+                    </div>
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--tw-light-blue); margin-top: 1.5rem; text-transform: uppercase;">Verified Service: 24/7 Emergency • 3 days ago</p>
+                </div>
+
+                <!-- Review 7 -->
+                <div class="review-card reveal">
+                    <div>
+                        <div class="flex items-center" style="gap: 1rem; margin-bottom: 1.25rem;">
+                            <div class="review-avatar">RW</div>
+                            <div>
+                                <h4 style="font-weight: 700; color: var(--tw-dark-blue);">Robert Wilson</h4>
+                                <div class="flex" style="gap: 2px;"><span style="color: var(--tw-light-blue);">★★★★★</span></div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-main); font-style: italic;">"Our water bill spiked unexpectedly. WaterDro performed electronic Leak Repair detection, found an underground slab leak, and repaired it the same day."</p>
+                    </div>
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--tw-light-blue); margin-top: 1.5rem; text-transform: uppercase;">Verified Service: Leak Repair • 4 days ago</p>
+                </div>
+
+                <!-- Review 8 -->
+                <div class="review-card reveal">
+                    <div>
+                        <div class="flex items-center" style="gap: 1rem; margin-bottom: 1.25rem;">
+                            <div class="review-avatar">AT</div>
+                            <div>
+                                <h4 style="font-weight: 700; color: var(--tw-dark-blue);">Amanda Taylor</h4>
+                                <div class="flex" style="gap: 2px;"><span style="color: var(--tw-light-blue);">★★★★★</span></div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-main); font-style: italic;">"Tree roots had blocked our sewer drain. WaterDro used a camera inspection and hydro-jet Drain Cleaning to clear the line completely. Very polite crew."</p>
+                    </div>
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--tw-light-blue); margin-top: 1.5rem; text-transform: uppercase;">Verified Service: Drain Cleaning • 5 days ago</p>
+                </div>
+
+                <!-- Review 9 -->
+                <div class="review-card reveal">
+                    <div>
+                        <div class="flex items-center" style="gap: 1rem; margin-bottom: 1.25rem;">
+                            <div class="review-avatar">DM</div>
+                            <div>
+                                <h4 style="font-weight: 700; color: var(--tw-dark-blue);">David Miller</h4>
+                                <div class="flex" style="gap: 2px;"><span style="color: var(--tw-light-blue);">★★★★★</span></div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-main); font-style: italic;">"Our tankless water heater kept showing an error code. WaterDro flushed the system, replaced the heating sensor, and got it working like brand new."</p>
+                    </div>
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--tw-light-blue); margin-top: 1.5rem; text-transform: uppercase;">Verified Service: Water Heaters • 1 week ago</p>
+                </div>
+
+                <!-- Review 10 -->
+                <div class="review-card reveal">
+                    <div>
+                        <div class="flex items-center" style="gap: 1rem; margin-bottom: 1.25rem;">
+                            <div class="review-avatar">JC</div>
+                            <div>
+                                <h4 style="font-weight: 700; color: var(--tw-dark-blue);">Jessica Clark</h4>
+                                <div class="flex" style="gap: 2px;"><span style="color: var(--tw-light-blue);">★★★★★</span></div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-main); font-style: italic;">"Great Pipe Installation work for our new laundry room and master bath addition. Neat soldering, up to code, and passed city inspection on the first try."</p>
+                    </div>
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--tw-light-blue); margin-top: 1.5rem; text-transform: uppercase;">Verified Service: Pipe Installation • 1 week ago</p>
+                </div>
+
+                <!-- Review 11 -->
+                <div class="review-card reveal">
+                    <div>
+                        <div class="flex items-center" style="gap: 1rem; margin-bottom: 1.25rem;">
+                            <div class="review-avatar">CL</div>
+                            <div>
+                                <h4 style="font-weight: 700; color: var(--tw-dark-blue);">Christopher Lee</h4>
+                                <div class="flex" style="gap: 2px;"><span style="color: var(--tw-light-blue);">★★★★★</span></div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-main); font-style: italic;">"We manage a 4-story office building and rely on WaterDro for Commercial Plumbing. They upgraded 12 restroom flush valves after hours with zero disruption."</p>
+                    </div>
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--tw-light-blue); margin-top: 1.5rem; text-transform: uppercase;">Verified Service: Commercial Plumbing • 2 weeks ago</p>
+                </div>
+
+                <!-- Review 12 -->
+                <div class="review-card reveal">
+                    <div>
+                        <div class="flex items-center" style="gap: 1rem; margin-bottom: 1.25rem;">
+                            <div class="review-avatar">AW</div>
+                            <div>
+                                <h4 style="font-weight: 700; color: var(--tw-dark-blue);">Ashley Wright</h4>
+                                <div class="flex" style="gap: 2px;"><span style="color: var(--tw-light-blue);">★★★★★</span></div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-main); font-style: italic;">"A frozen pipe burst in our garage during a winter storm. WaterDro's 24/7 Emergency plumber arrived within 30 minutes and replaced the damaged section fast."</p>
+                    </div>
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--tw-light-blue); margin-top: 1.5rem; text-transform: uppercase;">Verified Service: 24/7 Emergency • 2 weeks ago</p>
+                </div>
+
+                <!-- Review 13 -->
+                <div class="review-card reveal">
+                    <div>
+                        <div class="flex items-center" style="gap: 1rem; margin-bottom: 1.25rem;">
+                            <div class="review-avatar">MK</div>
+                            <div>
+                                <h4 style="font-weight: 700; color: var(--tw-dark-blue);">Matthew King</h4>
+                                <div class="flex" style="gap: 2px;"><span style="color: var(--tw-light-blue);">★★★★★</span></div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-main); font-style: italic;">"Our upstairs shower valve was leaking into the living room ceiling. WaterDro fixed the leak and replaced the cartridge quickly at a very fair flat rate."</p>
+                    </div>
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--tw-light-blue); margin-top: 1.5rem; text-transform: uppercase;">Verified Service: Leak Repair • 3 weeks ago</p>
+                </div>
+
+                <!-- Review 14 -->
+                <div class="review-card reveal">
+                    <div>
+                        <div class="flex items-center" style="gap: 1rem; margin-bottom: 1.25rem;">
+                            <div class="review-avatar">OS</div>
+                            <div>
+                                <h4 style="font-weight: 700; color: var(--tw-dark-blue);">Olivia Scott</h4>
+                                <div class="flex" style="gap: 2px;"><span style="color: var(--tw-light-blue);">★★★★★</span></div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-main); font-style: italic;">"Fast and clean Drain Cleaning! They fixed our jammed garbage disposal and cleared the kitchen trap without leaving a single drop of mess under the sink."</p>
+                    </div>
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--tw-light-blue); margin-top: 1.5rem; text-transform: uppercase;">Verified Service: Drain Cleaning • 1 month ago</p>
+                </div>
+
+                <!-- Review 15 -->
+                <div class="review-card reveal">
+                    <div>
+                        <div class="flex items-center" style="gap: 1rem; margin-bottom: 1.25rem;">
+                            <div class="review-avatar">JG</div>
+                            <div>
+                                <h4 style="font-weight: 700; color: var(--tw-dark-blue);">James Green</h4>
+                                <div class="flex" style="gap: 2px;"><span style="color: var(--tw-light-blue);">★★★★★</span></div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-main); font-style: italic;">"Their plumbing work is more reliable and affordable than any other company in town. WaterDro installed our hybrid water heater and we couldn't be happier."</p>
+                    </div>
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--tw-light-blue); margin-top: 1.5rem; text-transform: uppercase;">Verified Service: Water Heaters • 1 month ago</p>
+                </div>
+
+                <!-- Review 16 -->
+                <div class="review-card reveal">
+                    <div>
+                        <div class="flex items-center" style="gap: 1rem; margin-bottom: 1.25rem;">
+                            <div class="review-avatar">SA</div>
+                            <div>
+                                <h4 style="font-weight: 700; color: var(--tw-dark-blue);">Sophia Adams</h4>
+                                <div class="flex" style="gap: 2px;"><span style="color: var(--tw-light-blue);">★★★★★</span></div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-main); font-style: italic;">"Every plumber at WaterDro is knowledgeable and respectful. They installed new outdoor hose bibs and main shut-off valves for our house effortlessly."</p>
+                    </div>
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--tw-light-blue); margin-top: 1.5rem; text-transform: uppercase;">Verified Service: Pipe Installation • 2 months ago</p>
+                </div>
+
+                <!-- Review 17 -->
+                <div class="review-card reveal">
+                    <div>
+                        <div class="flex items-center" style="gap: 1rem; margin-bottom: 1.25rem;">
+                            <div class="review-avatar">DB</div>
+                            <div>
+                                <h4 style="font-weight: 700; color: var(--tw-dark-blue);">Daniel Baker</h4>
+                                <div class="flex" style="gap: 2px;"><span style="color: var(--tw-light-blue);">★★★★★</span></div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-main); font-style: italic;">"The Commercial Plumbing team at WaterDro works hard and delivers on schedule. They repiped our retail plaza's main water line with zero hiccups."</p>
+                    </div>
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--tw-light-blue); margin-top: 1.5rem; text-transform: uppercase;">Verified Service: Commercial Plumbing • 2 months ago</p>
+                </div>
+
+                <!-- Review 18 -->
+                <div class="review-card reveal">
+                    <div>
+                        <div class="flex items-center" style="gap: 1rem; margin-bottom: 1.25rem;">
+                            <div class="review-avatar">IG</div>
+                            <div>
+                                <h4 style="font-weight: 700; color: var(--tw-dark-blue);">Isabella Gonzalez</h4>
+                                <div class="flex" style="gap: 2px;"><span style="color: var(--tw-light-blue);">★★★★★</span></div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-main); font-style: italic;">"Booking a 24/7 Emergency plumber with WaterDro was so easy. Dispatch kept us updated and the technician fixed our backed-up main line at midnight!"</p>
+                    </div>
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--tw-light-blue); margin-top: 1.5rem; text-transform: uppercase;">Verified Service: 24/7 Emergency • 3 months ago</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section (Same to same as he fe.html) -->
+    <footer class="footer-containerfoofon">
+        <div class="fe-container">
+              <div class="curve-dividerfoofon">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path class="shape-fillfoofon" d="M0,32L60,42.7C120,53,240,75,360,80C480,85,600,75,720,58.7C840,43,960,21,1080,16C1200,11,1320,21,1380,26.7L1440,32V0L1380,0C1320,0,1200,0,1080,0C960,0,840,0,720,0C600,0,480,0,360,0C240,0,120,0,60,0L0,0Z"></path>
+            </svg>
+        </div>
+            <!-- Main Grid for 4 Columns -->
+        <div class="fe-footer-grid">
+            
+           <!-- Column 1: Brand & Description -->
+            <div class="fe-footer-col">
+              
+<a href="index.html" class="fe-brand-header">
+
+                     <div class="ser-image-container">
+                   <img src="image/logo.png" alt="Logo" style="width: 48px; height: 48px; object-fit: cover; border-radius: 50%;">
+                </div>
+                    <h2 class="fe-brand-title"><span class="wd-water">Water</span><span class="wd-dro">Dro</span></h2>
+                </a>
+                <p class="fe-brand-desc">
+                    Your trusted Chicago, IL partner for all residential and commercial plumbing needs. We fix it right, day or night.
+                </p>
+            </div>
+
+       
+                  <!-- Column 2: Quick Links -->
+                <div class="fe-footer-col">
+                    <h3 class="fe-footer-heading">Quick Links</h3>
+                    <ul class="fe-footer-list">
+                        <li>
+                            <a href="index.html">
+                                <svg class="fe-link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                                Home
+                            </a>
+                        </li>
+                        <li>
+                            <a href="Reviews.html">
+                                <svg class="fe-link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                                REVIEWS
+                            </a>
+                        </li>
+                        <li>
+                            <a href="Team.html">
+                                <svg class="fe-link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                                MEET OUR TEAM
+                            </a>
+                        </li>
+                        <li>
+                            <a href="Privacy Policy.html">
+                                <svg class="fe-link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                                Privacy Policy
+                            </a>
+                        </li>
+                        <li>
+                            <a href="Terms of service.html">
+                                <svg class="fe-link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                                Terms of service
+                            </a>
+                        </li>
+	 <li>
+                            <a href="tel:+18773460820" >
+                                <svg class="fe-link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                                 Contact Us
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Our Services -->
+                <div class="fe-footer-col">
+                    <h3 class="fe-footer-heading">Our Services</h3>
+                    <ul class="fe-footer-list">
+                        <li>
+                            <a href="Leak Repair.html">
+                                <svg class="fe-link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                                Leak Repair
+                            </a>
+                        </li>
+                        <li>
+                            <a href="Drain Cleaning.html">
+                                <svg class="fe-link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                                Drain Cleaning
+                            </a>
+                        </li>
+                        <li>
+                            <a href="Water Heaters.html">
+                                <svg class="fe-link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                                Water Heaters
+                            </a>
+                        </li>
+                        <li>
+                            <a href="Pipe Installation.html">
+                                <svg class="fe-link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                                Pipe Installation
+                            </a>
+                        </li>
+                        <li>
+                            <a href="Commercial Plumbing.html">
+                                <svg class="fe-link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                                Commercial Plumbing
+                            </a>
+                        </li>
+   <li>
+                            <a href="Emergency Plumbing.html">
+                                <svg class="fe-link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                                24/7 Emergency
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact Info -->
+                <div class="fe-footer-col">
+                    <h3 class="fe-footer-heading">Contact Info</h3>
+                    
+                    <!-- Phone -->
+                    <div class="fe-contact-item">
+                        <svg class="fe-contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                        <a href="tel:+18773460820" class="fe-contact-text fe-large">
+                            +1 (877) 346-0820
+                        </a>
+                    </div>
+                    
+                    <!-- Email -->
+                    <div class="fe-contact-item">
+                        <svg class="fe-contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        <a href="mailto:service@waterdro.com" class="fe-contact-text">
+                            service@waterdro.com
+                        </a>
+                    </div>
+                </div>
+                
+            </div>
+
+             <!-- Bottom Bar -->
+            <div class="fe-footer-bottom">
+                <div class="fe-copyright">
+                    &copy; 2026 WaterDro. All rights reserved.
+                </div>
+                <div class="fe-bottom-links">
+                    <a href="Privacy Policy.html">Privacy Policy</a>
+                    <a href="Terms of service.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lucide Icons Script (From he fe.html) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        /* Content Animations & Intersection Observer */
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    const counters = entry.target.querySelectorAll('.stat-number');
+                    counters.forEach(counter => animateCounter(counter));
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        function animateCounter(el) {
+            if (el.classList.contains('counted')) return;
+            el.classList.add('counted');
+            const target = parseInt(el.getAttribute('data-target'));
+            let current = 0;
+            const timer = setInterval(() => {
+                current += target / 60;
+                if (current >= target) {
+                    el.innerText = target;
+                    clearInterval(timer);
+                } else {
+                    el.innerText = Math.ceil(current);
+                }
+            }, 30);
+        }
+
+        /* Slider Logic (Full 5 Slides) */
+        let currentSlide = 0;
+        const totalSlides = 5; 
+        const sliderTrack = document.getElementById('slider');
+
+        function moveSlide(dir) {
+            currentSlide = (currentSlide + dir + totalSlides) % totalSlides;
+            updateSlider();
+        }
+
+        function goToSlide(index) {
+            currentSlide = index;
+            updateSlider();
+        }
+
+        function updateSlider() {
+            sliderTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+            const dots = document.querySelectorAll('.slider-dot');
+            dots.forEach((dot, index) => {
+                dot.style.backgroundColor = (index === currentSlide) ? 'var(--tw-dark-blue)' : '#bae6fd';
+                dot.style.width = (index === currentSlide) ? '3.5rem' : '2.5rem';
+            });
+        }
+
+        /* Slider Auto Play Logic */
+        let autoSlider = setInterval(() => moveSlide(1), 3500);
+
+        const sliderContainer = document.getElementById('sliderContainer');
+        
+        sliderContainer.addEventListener('mouseenter', () => clearInterval(autoSlider));
+        sliderContainer.addEventListener('touchstart', () => clearInterval(autoSlider));
+        
+        sliderContainer.addEventListener('mouseleave', () => {
+            clearInterval(autoSlider);
+            autoSlider = setInterval(() => moveSlide(1), 3500);
+        });
+        sliderContainer.addEventListener('touchend', () => {
+            clearInterval(autoSlider);
+            autoSlider = setInterval(() => moveSlide(1), 3500);
+        });
+
+        // ================= Initialize Icons & Navbar Scripts (From he fe.html) =================
+        if (typeof lucide !== 'undefined') {
+            lucide.createIcons();
+        }
+
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        const servicesDropdown = document.getElementById('servicesDropdown');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('ser-active');
+            const spans = menuToggle.getElementsByTagName('span');
+            if(navMenu.classList.contains('ser-active')) {
+                spans[0].style.transform = 'rotate(45deg) translate(6px, 6px)';
+                spans[1].style.opacity = '0';
+                spans[2].style.transform = 'rotate(-45deg) translate(7px, -7px)';
+            } else {
+                spans[0].style.transform = 'none';
+                spans[1].style.opacity = '1';
+                spans[2].style.transform = 'none';
+            }
+        });
+
+        servicesDropdown.addEventListener('click', (e) => {
+            if (window.innerWidth <= 992) {
+                const trigger = e.target.closest('.ser-dropdown-trigger');
+                if (trigger) {
+                    e.preventDefault();
+                    servicesDropdown.classList.toggle('ser-mobile-open');
+                }
+            }
+        });
+
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 992) {
+                navMenu.classList.remove('ser-active');
+                servicesDropdown.classList.remove('ser-mobile-open');
+            }
+        });
+    </script>
+    <script src="waterdro-chicago-ai.js" defer></script>
+</body>
+</html>
